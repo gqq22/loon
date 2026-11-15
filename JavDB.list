@@ -1,7 +1,7 @@
 # Loon 分流规则：JavDB / Jable / MissAV / 115
 # 用法：在 Loon → 规则 → 远程规则，填入本文件的 GitHub Raw 链接
-# 注意：带“日本节点”的规则要求你的 Loon 里有一个同名策略组（日本节点），
-# 如果你的日本节点策略组不叫这个名字，把文件里的“日本节点”批量替换成你的组名即可。
+# 注意：带“日本手动策略”的规则要求你的 Loon 里有一个同名策略组（日本手动策略），
+# 如果你的日本手动策略策略组不叫这个名字，把文件里的“日本手动策略”批量替换成你的组名即可。
 # PROXY = 你的默认代理策略组（建议用非日本节点），DIRECT = 直连
 
 # ========== JavDB 核心（必须代理，非日本节点） ==========
@@ -9,9 +9,9 @@ DOMAIN-SUFFIX,jdforrepam.com,PROXY
 DOMAIN-SUFFIX,c0.jdbstatic.com,PROXY
 DOMAIN-SUFFIX,tp.spfcas.com,PROXY
 
-# ========== 封面拼接（建议代理，必须为日本节点） ==========
-DOMAIN-SUFFIX,pics.dmm.co.jp,日本节点
-DOMAIN-SUFFIX,awsimgsrc.dmm.co.jp,日本节点
+# ========== 封面拼接（建议代理，必须为日本手动策略） ==========
+DOMAIN-SUFFIX,pics.dmm.co.jp,日本手动策略
+DOMAIN-SUFFIX,awsimgsrc.dmm.co.jp,日本手动策略
 
 # ========== 播放源 ==========
 DOMAIN-SUFFIX,jable.tv,PROXY
@@ -22,7 +22,7 @@ DOMAIN-SUFFIX,missav.ai,PROXY
 
 # ========== 预告片 / 元数据 ==========
 DOMAIN-SUFFIX,fourhoi.com,PROXY
-DOMAIN-SUFFIX,image.mgstage.com,日本节点
+DOMAIN-SUFFIX,image.mgstage.com,日本手动策略
 
 # ========== 115 网盘（直连） ==========
 DOMAIN-SUFFIX,115.com,DIRECT
