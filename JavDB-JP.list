@@ -1,0 +1,11 @@
+# Loon 分流规则：DMM / MGStage 封面（必须走日本节点）
+# 订阅方法：Loon → 配置 → 规则分流 → 右上角 + → 添加远程规则
+# 粘贴本文件 Raw 链接，策略选“日本手动策略”
+# Raw: https://raw.githubusercontent.com/gqq22/loon/main/JavDB-JP.list
+
+# ========== 封面拼接（必须为日本节点） ==========
+DOMAIN-SUFFIX,pics.dmm.co.jp
+DOMAIN-SUFFIX,awsimgsrc.dmm.co.jp
+
+# ========== 预告片 / 元数据（必须为日本节点） ==========
+DOMAIN-SUFFIX,image.mgstage.com

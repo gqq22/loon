@@ -1,0 +1,19 @@
+# Loon 分流规则：JavDB / Jable / MissAV（走代理）
+# 订阅方法：Loon → 配置 → 规则分流 → 右上角 + → 添加远程规则
+# 粘贴本文件 Raw 链接，策略选 PROXY
+# Raw: https://raw.githubusercontent.com/gqq22/loon/main/JavDB-Proxy.list
+
+# ========== JavDB 核心（必须代理，非日本节点） ==========
+DOMAIN-SUFFIX,jdforrepam.com
+DOMAIN-SUFFIX,c0.jdbstatic.com
+DOMAIN-SUFFIX,tp.spfcas.com
+
+# ========== 播放源 ==========
+DOMAIN-SUFFIX,jable.tv
+DOMAIN-SUFFIX,memojav.com
+DOMAIN-SUFFIX,javp.cc
+DOMAIN-SUFFIX,javp.cc.cd
+DOMAIN-SUFFIX,missav.ai
+
+# ========== 预告片 / 元数据 ==========
+DOMAIN-SUFFIX,fourhoi.com
