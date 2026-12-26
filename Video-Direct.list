@@ -1,0 +1,20 @@
+# Loon 分流规则：视频站 / CDN（直连）
+# 订阅方法：Loon → 配置 → 规则分流 → 右上角 + → 添加远程规则
+# 粘贴本文件 Raw 链接，策略选 DIRECT
+# Raw: https://raw.githubusercontent.com/gqq22/loon/main/Video-Direct.list
+
+DOMAIN-SUFFIX,kankanya.pro,DIRECT
+DOMAIN-SUFFIX,dandanya.pro,DIRECT
+DOMAIN-SUFFIX,dandanya.fun,DIRECT
+DOMAIN-SUFFIX,dandanya.me,DIRECT
+DOMAIN-SUFFIX,dandanya.vip,DIRECT
+DOMAIN-SUFFIX,doubanic.com,DIRECT
+DOMAIN-SUFFIX,zshtys888.com,DIRECT
+DOMAIN-SUFFIX,cmecloud.cn,DIRECT
+DOMAIN-SUFFIX,toutiaovod.com,DIRECT
+DOMAIN-KEYWORD,ffzy,DIRECT
+DOMAIN-KEYWORD,lzcdn,DIRECT
+DOMAIN-KEYWORD,cdnlz,DIRECT
+DOMAIN-KEYWORD,yzzy,DIRECT
+DOMAIN-KEYWORD,fengbao,DIRECT
+DOMAIN-KEYWORD,ddbbffcdn,DIRECT
