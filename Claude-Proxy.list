@@ -1,0 +1,10 @@
+# Loon 分流规则：Claude / Anthropic（走代理）
+# 订阅方法：Loon → 配置 → 规则分流 → 右上角 + → 添加远程规则
+# 粘贴本文件 Raw 链接，策略选你的代理策略组（建议美国节点，Claude 对地区敏感）
+# Raw: https://raw.githubusercontent.com/gqq22/loon/main/Claude-Proxy.list
+
+# ========== Claude 核心 ==========
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claudeusercontent.com
